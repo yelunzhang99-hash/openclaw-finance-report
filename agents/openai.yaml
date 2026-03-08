@@ -1,0 +1,4 @@
+interface:
+  display_name: "OpenClaw Finance Report"
+  short_description: "CSV finance reports with AI categorization"
+  default_prompt: "Use $openclaw-finance-report to classify CSV purposes via API and generate visual finance reports with subscription checks."

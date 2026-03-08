@@ -1,0 +1,13 @@
+.venv_test/
+__pycache__/
+*.pyc
+
+csv_data/
+output/
+output_no_key/
+skill_output/
+
+subscription_state.json
+sample_state.json
+
+_tmp_*.js
